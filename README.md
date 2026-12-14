@@ -1,4 +1,4 @@
-# TUI App
+# nexus
 
 Standalone Go terminal application. See [brief.md](brief.md) for the product scope.
 
