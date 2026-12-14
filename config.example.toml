@@ -1,0 +1,7 @@
+# Copy to the path shown in Settings, or set TUIAPP_CONFIG to this file's copy.
+version = 1
+theme = "neon" # neon, dusk, ice
+background_colour = "theme" # theme or a custom #RRGGBB colour
+background_style = "solid" # solid, gradient, terminal
+startup_animation = true
+start_screen = "dashboard" # dashboard, modules, settings, domain-intelligence, ip-intelligence, nmap-scanner

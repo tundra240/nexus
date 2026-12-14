@@ -1,0 +1,6 @@
+/bin/
+/reports/
+/tools/exiftool/
+/.cache/
+*.log
+coverage.out
